@@ -7,6 +7,9 @@ to the NetworkX Python Library, which is a library for creating graphes, and com
 ***
 In this Project I implemented 2 abstract classes (given by my OOP Course lecturer) with two classes, and a class the represents a node in the graph. See descriptions and explanations at DiGraph page and GraphAlgo page. 
 
+The Project Diagram:
+![UML Diagram](https://i.ibb.co/WGTGJx5/uml.jpg)
+
 ### ### 
 
 ## Comparisons: ## 
