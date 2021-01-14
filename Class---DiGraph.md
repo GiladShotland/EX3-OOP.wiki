@@ -31,7 +31,9 @@ This class represents a node in a graph, and stores the weight,key, all the edge
 The class includes the following methods:
 
 1.get_key - getting an integer represents the id of the node
+
 2.get_weight  -getting a float represents the weight of the node
+
 3.set_weight - setting a float as the node's weight 
 
 ## Related Links: ## 
