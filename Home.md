@@ -1,4 +1,5 @@
 Welcome to the EX3-OOP wiki!
+
 This project is about implementing a Dirceted Weighted Graph (as defined at Graph Theory - link to wikipedia below) with bunch of Algorithms in Python, and comparing it 
 to the NetworkX Python Library, which is a library for creating graphes, and comparing it to my Java implementation (link to the repository below)
 
